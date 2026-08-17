@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard - SecureVote</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🗳️ SecureVote Admin
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="candidates.html">Candidates</a>
+
+        </div>
+
+    </nav>
+
+
+    <section class="section">
+
+        <h2>Election Administration Dashboard</h2>
+
+        <p>
+            Welcome to the SecureVote demonstration
+            administration dashboard.
+        </p>
+
+
+        <!-- Dashboard Cards -->
+
+        <div class="feature-container">
+
+
+            <div class="feature">
+
+                <h3>👥 Registered Voters</h3>
+
+                <p
+                    id="voterCount"
+                    style="font-size:30px;font-weight:bold;">
+                    0
+                </p>
+
+                <p>
+                    Demonstration count
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <h3>🗳️ Votes Cast</h3>
+
+                <p
+                    id="voteCount"
+                    style="font-size:30px;font-weight:bold;">
+                    0
+                </p>
+
+                <p>
+                    Demonstration count
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <h3>👤 Candidates</h3>
+
+                <p
+                    id="candidateCount"
+                    style="font-size:30px;font-weight:bold;">
+                    3
+                </p>
+
+                <p>
+                    Current candidates
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <h3>🟢 Election Status</h3>
+
+                <p
+                    style="font-size:22px;font-weight:bold;">
+                    OPEN
+                </p>
+
+                <p>
+                    Demonstration election
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Administration Actions -->
+
+        <h2 style="margin-top:70px;">
+            Administration Actions
+        </h2>
+
+
+        <div class="feature-container">
+
+
+            <div class="feature">
+
+                <h3>👤 Manage Candidates</h3>
+
+                <p>
+                    Add or manage election candidates.
+                </p>
+
+                <button
+                    onclick="manageCandidates()"
+                    style="padding:12px 25px;background:#0b3d91;color:white;border:none;border-radius:6px;cursor:pointer;">
+
+                    Manage Candidates
+
+                </button>
+
+            </div>
+
+
+            <div class="feature">
+
+                <h3>👥 Manage Voters</h3>
+
+                <p>
+                    View demonstration voter information.
+                </p>
+
+                <button
+                    onclick="manageVoters()"
+                    style="padding:12px 25px;background:#0b3d91;color:white;border:none;border-radius:6px;cursor:pointer;">
+
+                    Manage Voters
+
+                </button>
+
+            </div>
+
+
+            <div class="feature">
+
+                <h3>📊 View Results</h3>
+
+                <p>
+                    View the current demonstration results.
+                </p>
+
+                <button
+                    onclick="viewResults()"
+                    style="padding:12px 25px;background:#0b3d91;color:white;border:none;border-radius:6px;cursor:pointer;">
+
+                    View Results
+
+                </button>
+
+            </div>
+
+
+            <div class="feature">
+
+                <h3>⚙️ Election Settings</h3>
+
+                <p>
+                   Control the demonstration election.
+                </p>
+
+                <button
+                    onclick="electionSettings()"
+                    style="padding:12px 25px;background:#0b3d91;color:white;border:none;border-radius:6px;cursor:pointer;">
+
+                    Settings
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <p
+            id="adminMessage"
+            style="margin-top:40px;font-weight:bold;">
+        </p>
+
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            © 2026 SecureVote Electronic Voting System
+        </p>
+
+        <p>
+            Prototype for demonstration and development.
+        </p>
+
+    </footer>
+
+
+    <script>
+
+        function manageCandidates() {
+
+            document.getElementById("adminMessage").innerText =
+                "Candidate management will be added in the next stage.";
+
+        }
+
+
+        function manageVoters() {
+
+            document.getElementById("adminMessage").innerText =
+                "Voter management will be added in the next stage.";
+
+        }
+
+
+        function viewResults() {
+
+            document.getElementById("adminMessage").innerText =
+                "Election results will be added in the next stage.";
+
+        }
+
+
+        function electionSettings() {
+
+            document.getElementById("adminMessage").innerText =
+                "Election settings will be added in the next stage.";
+
+        }
+
+    </script>
+
+</body>
+
+</html> 
