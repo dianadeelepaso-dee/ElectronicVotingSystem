@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Voter Registration - SecureVote</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🗳️ SecureVote
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="register.html">Register</a>
+
+        </div>
+
+    </nav>
+
+
+    <section class="section">
+
+        <h2>Voter Registration</h2>
+
+        <p>
+            This is a demonstration registration form
+            for the SecureVote prototype.
+        </p>
+
+
+        <form id="registrationForm"
+              style="max-width:600px;margin:30px auto;text-align:left;">
+
+            <label>Full Name</label>
+
+            <input
+                type="text"
+                id="fullName"
+                placeholder="Enter your full name"
+                required
+                style="width:100%;padding:12px;margin:8px 0 20px;"
+            >
+
+
+            <label>Voter ID</label>
+
+            <input
+                type="text"
+                id="voterID"
+                placeholder="Example: VOTER001"
+                required
+                style="width:100%;padding:12px;margin:8px 0 20px;"
+            >
+
+
+            <label>Phone Number</label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter phone number"
+                required
+                style="width:100%;padding:12px;margin:8px 0 20px;"
+            >
+
+
+            <label>Create PIN</label>
+
+            <input
+                type="password"
+                id="pin"
+                placeholder="Create a PIN"
+                required
+                style="width:100%;padding:12px;margin:8px 0 20px;"
+            >
+
+
+            <button
+                type="submit"
+                style="padding:14px 30px;background:#0b3d91;color:white;border:none;border-radius:6px;cursor:pointer;"
+            >
+                Register
+            </button>
+
+        </form>
+
+
+        <p id="registrationMessage"></p>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            © 2026 SecureVote Electronic Voting System
+        </p>
+
+        <p>
+            Prototype for demonstration and development.
+        </p>
+
+    </footer>
+
+
+    <script>
+
+        document
+            .getElementById("registrationForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                document
+                    .getElementById("registrationMessage")
+                    .innerText =
+                    "Registration demonstration completed successfully.";
+
+            });
+
+    </script>
+
+</body>
+
+</html>
