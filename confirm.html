@@ -48,7 +48,7 @@
              style="max-width:500px;margin:40px auto;">
 
             <h3 id="selectedCandidate">
-                Candidate B
+                Loading candidate...
             </h3>
 
             <p>
@@ -108,12 +108,19 @@
 
     <script>
 
-        function submitVote() {
+        const urlParams = new URLSearchParams(window.location.search);
 
-            document
-                .getElementById("confirmationMessage")
-                .innerText =
-                "Your demonstration vote has been submitted successfully.";
+        const candidate =
+            urlParams.get("candidate");    
+        
+        document.getElementById("selectedCandidate"). innerText = 
+           candidate || "No candidate selected"
+
+    
+        function submitVote()  {
+
+            window.location.href = "success.html";
+                 
 
         }
 
