@@ -1,15 +1,246 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Electronic Voting System</title></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <body>
-            
-            <h1>Electronic Voting System</h1>
+    <title>SecureVote - Electronic Voting System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            🗳️ SecureVote
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#how">How It Works</a>
+            <a href="#security">Security</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Secure Electronic Voting
+            </h1>
 
             <p>
-                A secure digital voting system designed to make elections easier and more transparent
+                A modern digital voting platform designed to make
+                elections easier, accessible and transparent.
             </p>
 
-            </body>
-            </html>
+            <div class="buttons">
+
+                <a href="#how" class="btn primary">
+                    Learn How It Works
+                </a>
+
+                <a href="#contact" class="btn secondary">
+                    Request a Demo
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about" class="section">
+
+        <h2>About Our System</h2>
+
+        <p>
+            SecureVote is an electronic voting concept designed to
+            allow eligible voters to participate in elections using
+            a secure digital platform.
+        </p>
+
+        <p>
+            The system is designed with voter authentication,
+            ballot privacy, election monitoring and auditability
+            as important principles.
+        </p>
+
+    </section>
+
+
+    <!-- Features -->
+    <section class="features">
+
+        <h2>System Features</h2>
+
+        <div class="feature-container">
+
+            <div class="feature">
+                <h3>🔐 Secure Login</h3>
+                <p>
+                    Voters are authenticated before accessing
+                    the voting area.
+                </p>
+            </div>
+
+
+            <div class="feature">
+                <h3>🗳️ Electronic Voting</h3>
+                <p>
+                    Eligible voters can select and submit
+                    their ballot electronically.
+                </p>
+            </div>
+
+
+            <div class="feature">
+                <h3>🚫 Vote Protection</h3>
+                <p>
+                    The system is designed to help prevent
+                    duplicate voting.
+                </p>
+            </div>
+
+
+            <div class="feature">
+                <h3>📊 Election Results</h3>
+                <p>
+                    Authorized administrators can monitor
+                    election results.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- How It Works -->
+    <section id="how" class="section">
+
+        <h2>How It Works</h2>
+
+        <div class="steps">
+
+            <div class="step">
+                <span>1</span>
+                <h3>Registration</h3>
+                <p>
+                    Eligible voters are registered in the system.
+                </p>
+            </div>
+
+
+            <div class="step">
+                <span>2</span>
+                <h3>Verification</h3>
+                <p>
+                    The voter's identity and eligibility are verified.
+                </p>
+            </div>
+
+
+            <div class="step">
+                <span>3</span>
+                <h3>Secure Login</h3>
+                <p>
+                    The voter securely accesses the voting area.
+                </p>
+            </div>
+
+
+            <div class="step">
+                <span>4</span>
+                <h3>Cast Vote</h3
+                    <p>
+                    The ballot is securely recorded for counting.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Security -->
+    <section id="security" class="security">
+
+        <h2>Security & Privacy</h2>
+
+        <p>
+            Security and voter privacy are central to the design
+            of this system.
+        </p>
+
+        <div class="security-list">
+
+            <p>✓ Voter authentication</p>
+            <p>✓ Protection against duplicate voting</p>
+            <p>✓ Secure ballot handling</p>
+            <p>✓ Election audit records</p>
+            <p>✓ Controlled administrator access</p>
+            <p>✓ Voter privacy</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+
+        <h2>Interested in the Project?</h2>
+
+        <p>
+            This is a developing electronic voting system concept.
+            Contact us to learn more or request a demonstration.
+        </p>
+
+        <button onclick="showMessage()">
+            Request a Demo
+        </button>
+
+        <p id="message"></p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 SecureVote Electronic Voting System
+        </p>
+
+        <p>
+            Prototype for demonstration and development.
+        </p>
+
+    </footer>
+
+
+    <script>
+
+        function showMessage() {
+
+            document.getElementById("message").innerText =
+                "Thank you for your interest in SecureVote. Demo functionality will be added soon.";
+
+        }
+
+    </script>
+
+</body>
+</html>
