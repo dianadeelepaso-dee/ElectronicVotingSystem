@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Candidates - SecureVote</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🗳️ SecureVote
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="register.html">Register</a>
+
+            <a href="login.html">Login</a>
+
+        </div>
+
+    </nav>
+
+
+    <section class="section">
+
+        <h2>Election Candidates</h2>
+
+        <p>
+            Below are demonstration candidates for this
+            electronic voting system prototype.
+        </p>
+
+
+        <div class="feature-container">
+
+
+            <!-- Candidate 1 -->
+
+            <div class="feature">
+
+                <h3>Candidate A</h3>
+
+                <p>
+                    Position: President
+                </p>
+
+                <p>
+                    Candidate information and manifesto
+                    can be displayed here.
+                </p>
+
+                <button
+                    onclick="selectCandidate('Candidate A')"
+                    style="padding:12px 25px;background:#0b3d91;color:white;border:none;border-radius:6px;cursor:pointer;">
+                    Select
+                </button>
+
+            </div>
+
+
+            <!-- Candidate 2 -->
+
+            <div class="feature">
+
+                <h3>Candidate B</h3>
+
+                <p>
+                    Position: President
+                </p>
+
+                <p>
+                    Candidate information and manifesto
+                    can be displayed here.
+                </p>
+
+                <button
+                    onclick="selectCandidate('Candidate B')"
+                    style="padding:12px 25px;background:#0b3d91;color:white;border:none;border-radius:6px;cursor:pointer;">
+                    Select
+                </button>
+
+            </div>
+
+
+            <!-- Candidate 3 -->
+
+            <div class="feature">
+
+                <h3>Candidate C</h3>
+
+                <p>
+                    Position: President
+                </p>
+
+                <p>
+                    Candidate information and manifesto
+                    can be displayed here.
+                </p>
+
+                <button
+                    onclick="selectCandidate('Candidate C')"
+                    style="padding:12px 25px;background:#0b3d91;color:white;border:none;border-radius:6px;cursor:pointer;">
+                    Select
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+        <p id="candidateMessage"
+           style="margin-top:30px;font-weight:bold;">
+        </p>
+
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            © 2026 SecureVote Electronic Voting System
+        </p>
+
+        <p>
+            Prototype for demonstration and development.
+        </p>
+
+    </footer>
+
+
+    <script>
+
+        function selectCandidate(candidate) {
+
+            document
+                .getElementById("candidateMessage")
+                .innerText =
+                "You selected " + candidate +
+                ". Confirmation and vote submission will be added next.";
+
+        }
+
+    </script>
+
+</body>
+
+</html>
